@@ -1,6 +1,6 @@
 First open up terminal and type this: `sudo apt-get update` and then type: `sudo pip install --upgrade pip`
 
-Then make sure these are installed:
+Then make sure you have these:
 1. Python 2.7.9
 2. python-dev: `sudo apt-get install python-dev`
 3. Raspberry Pi (Model 2B)
