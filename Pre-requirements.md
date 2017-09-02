@@ -10,4 +10,4 @@ Then make sure you have these:
 7. python-espeak: `sudo apt-get install python-espeak`
 8. pyttsx (Included in requirements.txt)
 
-Once everything is installed open a terminal, cd to the project folder and type `pip install -r requirements.txt`
+Once everything is installed open a terminal, cd to the project folder and type `sudo pip install -r requirements.txt`
